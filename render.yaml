@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: poblacion-flood-ews-api
+    runtime: docker
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /api/v1/health
+    autoDeploy: true
