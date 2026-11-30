@@ -34,7 +34,7 @@ class FloodApiService {
       '${_cleanBaseUrl()}${ApiConstants.liveForecastEndpoint}?refresh=$refresh',
     );
     final response =
-        await _client.get(uri).timeout(const Duration(seconds: 15));
+        await _client.get(uri).timeout(const Duration(seconds: 45));
     if (response.statusCode != 200) {
       throw FloodApiException(
         'Server returned HTTP ${response.statusCode}: ${response.body}',
@@ -53,7 +53,7 @@ class FloodApiService {
           headers: {'Content-Type': 'application/json'},
           body: jsonEncode(request.toJson()),
         )
-        .timeout(const Duration(seconds: 12));
+        .timeout(const Duration(seconds: 30));
 
     if (response.statusCode != 200) {
       throw FloodApiException(

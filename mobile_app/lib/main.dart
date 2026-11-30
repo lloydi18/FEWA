@@ -83,9 +83,14 @@ class _MainNavigationShellState extends State<MainNavigationShell> {
               runSpacing: 6,
               children: [
                 ActionChip(
-                  label: const Text('Android Emulator'),
+                  label: const Text('Cloud (Render)'),
                   onPressed: () =>
                       controller.text = ApiConstants.defaultBaseUrl,
+                ),
+                ActionChip(
+                  label: const Text('Android Emulator'),
+                  onPressed: () =>
+                      controller.text = ApiConstants.emulatorPreset,
                 ),
                 ActionChip(
                   label: const Text('Localhost'),

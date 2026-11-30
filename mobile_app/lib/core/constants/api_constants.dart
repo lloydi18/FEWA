@@ -8,10 +8,11 @@ class ApiConstants {
   static const double latitude = 8.6336;
   static const double longitude = 126.0947;
 
-  /// Default base URL for Android Emulator -> host machine FastAPI.
-  /// Can be overridden at runtime via the in-app settings dialog.
-  static const String defaultBaseUrl = 'http://10.0.2.2:8000/api/v1';
+  /// Live Render cloud deployment URL.
+  static const String defaultBaseUrl =
+      'https://poblacion-flood-ews-api.onrender.com/api/v1';
 
+  static const String emulatorPreset = 'http://10.0.2.2:8000/api/v1';
   static const String localWifiPreset = 'http://192.168.1.100:8000/api/v1';
   static const String localhostPreset = 'http://127.0.0.1:8000/api/v1';
 
